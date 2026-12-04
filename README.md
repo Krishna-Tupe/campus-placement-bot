@@ -14,6 +14,18 @@ College placement notices arrive as long messages in busy groups, and most do no
 6. One SQL query finds the students who fit. Each gets the notice with the reason it matches and the last date.
 7. Students tap **Interested** or **Not for me**. Notices they say no to are not shown again.
 
+## Screenshots
+
+These use made-up demo notices.
+
+**A student gets a notice that fits, with the reason**
+
+<img src="student.png" alt="A student's choices and a matching notice with the reason it was sent" width="520">
+
+**The admin pastes a notice and checks the draft**
+
+<img src="admin.png" alt="A pasted notice and the draft the LLM made from it" width="620">
+
 ## Design choices
 
 - **The LLM only reads. SQL decides.** Eligibility is a yes or no rule, so it is checked in the database and not by the LLM.
