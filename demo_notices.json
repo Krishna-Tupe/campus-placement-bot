@@ -1,0 +1,286 @@
+[
+ {
+  "text": "Greetings from T&P Cell!\nCompany: Neelkamal Softworks\nRole: Software Engineer Trainee\nEligible branches: Computer, IT, E&TC\nCriteria: 7.0 CGPA and above, no active backlogs\nCTC: 6.5 LPA\nLocation: Pune\nLast date to apply: 14 December 2026\nApply: https://example.com/neelkamal",
+  "answer": {
+   "company": "Neelkamal Softworks",
+   "role": "Software Engineer Trainee",
+   "role_type": "Software",
+   "branches": [
+    "Computer",
+    "IT",
+    "E&TC"
+   ],
+   "min_cgpa": 7.0,
+   "stipend": null,
+   "ctc": 6.5,
+   "locations": [
+    "Pune"
+   ],
+   "deadline": "2026-12-14",
+   "link": "https://example.com/neelkamal"
+  }
+ },
+ {
+  "text": "*Internship Drive - Quantleaf Analytics*\nPosition - Data Analyst Intern (6 months)\nStipend: Rs. 25,000/month\nAll branches can apply, no CGPA criteria\nWork from home\nRegister before 10/12/2026\nhttps://example.com/quantleaf",
+  "answer": {
+   "company": "Quantleaf Analytics",
+   "role": "Data Analyst Intern",
+   "role_type": "Data",
+   "branches": [],
+   "min_cgpa": null,
+   "stipend": 25000,
+   "ctc": null,
+   "locations": [
+    "Remote"
+   ],
+   "deadline": "2026-12-10",
+   "link": "https://example.com/quantleaf"
+  }
+ },
+ {
+  "text": "Dear students, Vidyut Embedded Systems is hiring Embedded Engineers from ENTC and Electrical branches. Minimum 6.5 CGPA. Package 4.8 LPA. Job location Hinjewadi, Pune. Interested students should fill the form by 18th Dec 2026. Interviews will be held on 22nd Dec 2026.",
+  "answer": {
+   "company": "Vidyut Embedded Systems",
+   "role": "Embedded Engineer",
+   "role_type": "Electronics",
+   "branches": [
+    "E&TC",
+    "Electrical"
+   ],
+   "min_cgpa": 6.5,
+   "stipend": null,
+   "ctc": 4.8,
+   "locations": [
+    "Pune"
+   ],
+   "deadline": "2026-12-18",
+   "link": null
+  }
+ },
+ {
+  "text": "Hiring Alert!! Cloudkite (startup) wants Backend Developer Interns. 40k per month stipend + PPO of 12 LPA based on performance. Bangalore office. Any branch. Apply ASAP https://example.com/cloudkite",
+  "answer": {
+   "company": "Cloudkite",
+   "role": "Backend Developer Intern",
+   "role_type": "Software",
+   "branches": [],
+   "min_cgpa": null,
+   "stipend": 40000,
+   "ctc": 12,
+   "locations": [
+    "Bengaluru"
+   ],
+   "deadline": null,
+   "link": "https://example.com/cloudkite"
+  }
+ },
+ {
+  "text": "Company Name: Saptarang Retail Pvt Ltd\nProfile: Business Development Associate\nCTC: 5 to 7 LPA\nBranches: All\nLocation: Mumbai / Pune\nDeadline: 20 December 2026",
+  "answer": {
+   "company": "Saptarang Retail Pvt Ltd",
+   "role": "Business Development Associate",
+   "role_type": "Sales and Marketing",
+   "branches": [],
+   "min_cgpa": null,
+   "stipend": null,
+   "ctc": 5,
+   "locations": [
+    "Pune",
+    "Mumbai"
+   ],
+   "deadline": "2026-12-20",
+   "link": null
+  }
+ },
+ {
+  "text": "Testwell Labs campus drive for QA Engineer (manual + automation testing).\nEligibility: CS, IT only. 60% throughout academics.\nSalary: 4.2 LPA\nPlace: Hyderabad\nApply on or before 12 Dec 2026.",
+  "answer": {
+   "company": "Testwell Labs",
+   "role": "QA Engineer",
+   "role_type": "Testing",
+   "branches": [
+    "Computer",
+    "IT"
+   ],
+   "min_cgpa": null,
+   "stipend": null,
+   "ctc": 4.2,
+   "locations": [
+    "Hyderabad"
+   ],
+   "deadline": "2026-12-12",
+   "link": null
+  }
+ },
+ {
+  "text": "Reminder: the Orbitpeak Technologies pre-placement talk is on 9 December 2026 at 11 am in the seminar hall. They are offering Graduate Engineer Trainee - Software roles. Details on package will be shared in the talk.",
+  "answer": {
+   "company": "Orbitpeak Technologies",
+   "role": "Graduate Engineer Trainee - Software",
+   "role_type": "Software",
+   "branches": [],
+   "min_cgpa": null,
+   "stipend": null,
+   "ctc": null,
+   "locations": [],
+   "deadline": null,
+   "link": null
+  }
+ },
+ {
+  "text": "Meghdoot AI\nMachine Learning Intern\nOnly AI&DS and Computer students\nCGPA: 8+\nStipend 60,000 pm\nGurugram (on-site)\nLast date: 8 December 2026, 5 PM\nForm: https://example.com/meghdoot-ml",
+  "answer": {
+   "company": "Meghdoot AI",
+   "role": "Machine Learning Intern",
+   "role_type": "Data",
+   "branches": [
+    "Computer",
+    "AI & DS"
+   ],
+   "min_cgpa": 8.0,
+   "stipend": 60000,
+   "ctc": null,
+   "locations": [
+    "Delhi NCR"
+   ],
+   "deadline": "2026-12-08",
+   "link": "https://example.com/meghdoot-ml"
+  }
+ },
+ {
+  "text": "Kalpavriksha Power Ltd. invites applications for Graduate Engineer Trainee (Plant Maintenance).\nBranch: Mechanical, Electrical\nCGPA 6.0 and above\nCTC 5.4 LPA\nLocation: Nagpur\nClosing date: 24 December 2026",
+  "answer": {
+   "company": "Kalpavriksha Power Ltd.",
+   "role": "Graduate Engineer Trainee (Plant Maintenance)",
+   "role_type": "Other",
+   "branches": [
+    "Mechanical",
+    "Electrical"
+   ],
+   "min_cgpa": 6.0,
+   "stipend": null,
+   "ctc": 5.4,
+   "locations": [
+    "Other"
+   ],
+   "deadline": "2026-12-24",
+   "link": null
+  }
+ },
+ {
+  "text": "Placement notice: Siliconnest Semiconductors - VLSI Design Intern. Eligible: E&TC. Min CGPA 7.5. Stipend Rs 35,000 per month for 6 months, full time offer of 9 LPA after internship. Location Noida. Apply by 15-12-2026 at https://example.com/siliconnest",
+  "answer": {
+   "company": "Siliconnest Semiconductors",
+   "role": "VLSI Design Intern",
+   "role_type": "Electronics",
+   "branches": [
+    "E&TC"
+   ],
+   "min_cgpa": 7.5,
+   "stipend": 35000,
+   "ctc": 9,
+   "locations": [
+    "Delhi NCR"
+   ],
+   "deadline": "2026-12-15",
+   "link": "https://example.com/siliconnest"
+  }
+ },
+ {
+  "text": "Hello all,\nPixelbaithak is looking for Frontend Developers (React). Hybrid from Chennai or fully remote. Salary 8 LPA. No branch restriction. Share your resume at the placement office before 17th December 2026.",
+  "answer": {
+   "company": "Pixelbaithak",
+   "role": "Frontend Developer",
+   "role_type": "Software",
+   "branches": [],
+   "min_cgpa": null,
+   "stipend": null,
+   "ctc": 8,
+   "locations": [
+    "Chennai",
+    "Remote"
+   ],
+   "deadline": "2026-12-17",
+   "link": null
+  }
+ },
+ {
+  "text": "Company: Gramseva Fintech\nRole: Marketing Intern\nStipend: 12,000 per month\nDuration: 3 months\nLocation: Pune\nEligibility: open to all branches",
+  "answer": {
+   "company": "Gramseva Fintech",
+   "role": "Marketing Intern",
+   "role_type": "Sales and Marketing",
+   "branches": [],
+   "min_cgpa": null,
+   "stipend": 12000,
+   "ctc": null,
+   "locations": [
+    "Pune"
+   ],
+   "deadline": null,
+   "link": null
+  }
+ },
+ {
+  "text": "Setubandh Infra - Site Engineer\nCivil engineering students only, 6.5 CGPA minimum\nRs 4 LPA\nMumbai\nLast date 11 December 2026",
+  "answer": {
+   "company": "Setubandh Infra",
+   "role": "Site Engineer",
+   "role_type": "Other",
+   "branches": [
+    "Civil"
+   ],
+   "min_cgpa": 6.5,
+   "stipend": null,
+   "ctc": 4,
+   "locations": [
+    "Mumbai"
+   ],
+   "deadline": "2026-12-11",
+   "link": null
+  }
+ },
+ {
+  "text": "Join Datasarita as a Data Engineer! What we offer: 10.5 LPA, health insurance, 5 days working. Who can apply: 2027 batch from Computer, IT, AI&DS with 7 CGPA. Where: Bengaluru, Hyderabad. When: applications close 16 December 2026, joining July 2027.",
+  "answer": {
+   "company": "Datasarita",
+   "role": "Data Engineer",
+   "role_type": "Data",
+   "branches": [
+    "Computer",
+    "IT",
+    "AI & DS"
+   ],
+   "min_cgpa": 7.0,
+   "stipend": null,
+   "ctc": 10.5,
+   "locations": [
+    "Bengaluru",
+    "Hyderabad"
+   ],
+   "deadline": "2026-12-16",
+   "link": null
+  }
+ },
+ {
+  "text": "Tarang Telecom Services, 120 openings for Network Support Engineer. E&TC, IT and Electrical. No CGPA cutoff. 3.6 LPA. Anywhere in Maharashtra, training at Pune. Link: https://example.com/tarang Last day: 19 December 2026",
+  "answer": {
+   "company": "Tarang Telecom Services",
+   "role": "Network Support Engineer",
+   "role_type": "Electronics",
+   "branches": [
+    "IT",
+    "E&TC",
+    "Electrical"
+   ],
+   "min_cgpa": null,
+   "stipend": null,
+   "ctc": 3.6,
+   "locations": [
+    "Pune"
+   ],
+   "deadline": "2026-12-19",
+   "link": "https://example.com/tarang"
+  }
+ }
+]
